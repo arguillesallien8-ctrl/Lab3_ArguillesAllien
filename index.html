@@ -14,7 +14,7 @@
  
   <main class="container"> 
     <section class="profile"> 
-      <img src="images/profile.jpg"> 
+      <img src="images/profile.jpg" alt="My profile photo"> 
       <div> 
         <h2>About This Website</h2> 
         <p>Hello! This is my sample static website for ITec 138. 
@@ -24,10 +24,15 @@
         <p id="message" aria-live="polite">The message will appear here.</p> 
       </div> 
     </section> 
+
+    <section class="notice">
+      <h2>Latest Notice</h2>
+      <p id="notice-text">This portfolio was reviewed and updated for ITec 138 website maintenance. Content and links were checked on December 7, 2026.</p>
+    </section>
   </main> 
  
   <footer> 
-    <p>ITec 138 – Web Systems &amp; Technologies I</p> 
+    <p>Last maintained: <span id="maintenance-date">December 7, 2026</span></p> 
   </footer>
    <script src="js/script.js"></script> 
 </body> 
